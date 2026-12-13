@@ -1,7 +1,6 @@
 # LLD-Practice
   
-  Parking-lot
-  
+  Ex. 
   
   Notify-me-observer
   
